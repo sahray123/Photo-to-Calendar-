@@ -439,7 +439,7 @@ public class App {
             } else if (date2.matcher(fixedDate).matches()) {
                 fixedDate = fixedDate.substring(0, fixedDate.length() - 2) + "20" + fixedDate.substring(fixedDate.length() - 2);
             } else {
-                return "Date format is invalid";
+                return "Date format is invalid.";
             }
             
         } 
@@ -483,7 +483,7 @@ public class App {
         if (parts.length == 2) {
             if (!parts[0].endsWith("AM") && !parts[0].endsWith("PM")) {
                 if (!parts[1].endsWith("AM") && !parts[1].endsWith("PM")) {
-                    return "Time must specify indicators: AM/PM";
+                    return "Time must specify indicators: AM/PM.";
                 } else if (parts[1].endsWith("AM")) {
                     parts[0] = parts[0] + "AM";
                 } else if (parts[1].endsWith("PM")) {
