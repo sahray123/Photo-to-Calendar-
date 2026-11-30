@@ -111,12 +111,16 @@ Event(s) successfully exported to: /Users/sahiti/Downloads/Kubernetes_Workshop.i
 
 
 ## Notes 
+- Tested manually on macOS across multiple flyer formats, missing fields, invalid date/time formats, and overnight events (did not use automated JUnit Tests)
+- Used a separate branch for OCR data fix and added the schedule features directly on the main
+
       
 
 ## Design Documents 
 The docs folder contains the project's Eisenhower Matrix and system diagram
 
 ## Demo
+https://youtu.be/tlyZNWDvfr8
 
 
 
