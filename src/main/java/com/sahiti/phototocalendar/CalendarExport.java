@@ -38,7 +38,7 @@ public class CalendarExport {
       
     }
 
-    //Add a day when the end is after start to allow for overnight entries
+    //Add a day when the end is before start to allow for overnight entries
     //Ex: 11:30 pm to 12:30 pm
     //Not changing the days would make the end time before the start time, causing an error
     
