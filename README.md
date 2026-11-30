@@ -12,7 +12,7 @@ The initial MVP plan focused on processing one image at a time and exporting sep
 
 
 ## How It Works  
-1. Image input and event name: The user enters a local image path in the terminal. The app checks that the file exists, is not blank and is readable. It allows the user to retry or cancel on errors or have a clean exit (Ctrl+D).The program prompts the user for an event name.
+1. Image input and event name: The user enters a local image path in the terminal. The app checks that the file exists, is not blank and is readable. It allows the user to retry or cancel on errors or have a clean exit (Ctrl+D). The program prompts the user for an event name.
 2. Text Extraction: Tess4J uses Tesseract OCR and the bundled English language data to read text from the image.
 3. Field Parsing. Regex (Pattern/Matcher) and java.time rules extract the date, start and end times (including automatic 1 hour range for single times and overnight time wrap-arounds).
 4. User Review: The user inspects the parsed fields and the system's default time zone, edits fields or presses 'x' to confirm and move on. Invalid date/time formats force the user to retry or cancel; the user cannot confirm and exit with blank fields.
@@ -34,7 +34,7 @@ The initial MVP plan focused on processing one image at a time and exporting sep
 ## Requirements
 1. Java 17 or higher
 2. Maven (Build Tool)
-3. Tesseract OCR (required by Tess4J): run `brew install tesseract` on macOS (or install Tesseract for your system on Windows/Linux)
+3. Tesseract OCR (required by Tess4J): run `brew install tesseract` on macOS (or install Tesseract for your system on Windows/Linux - Untested)
 
 ## Clone, Build, and Run
 1. Clone the repo and enter the project root: `git clone https://github.com/sahray123/Photo-to-Calendar-.git` and `cd Photo-to-Calendar-` (Always run from the repository root. If the program can't find the tessdata/ folder, it will tell the user to run from the repo root and exit the program.)
@@ -111,12 +111,16 @@ Event(s) successfully exported to: /Users/sahiti/Downloads/Kubernetes_Workshop.i
 
 
 ## Notes 
+- Tested manually on macOS across multiple flyer formats, missing fields, invalid date/time formats, and overnight events (did not use automated JUnit Tests)
+- Used a separate branch for OCR data fix and added the schedule features directly on the main
+
       
 
 ## Design Documents 
 The docs folder contains the project's Eisenhower Matrix and system diagram
 
 ## Demo
+https://youtu.be/tlyZNWDvfr8
 
 
 
